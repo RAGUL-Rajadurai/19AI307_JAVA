@@ -1,49 +1,119 @@
-# Ex.No:2(C)    SINGLE ARRAY
+# Ex.No:2(C) ACCESS SPECIFIERS
+
+## QUESTION:
+
+Write a Java program to create a class **Person** with private instance variables:
+
+* `name`
+* `age`
+* `country`
+
+Provide **public getter and setter methods** to access and modify these variables.
+Read user input for name, age, and country, set the values using setter methods, and display them using getter methods.
+
+---
 
 ## AIM:
-To create a java program to read 5 values and display the all 5 values from array using single dimensional array.
+
+To implement a Java program demonstrating the concept of **access specifiers**, specifically encapsulation, by using private variables with public getter and setter methods.
+
+---
 
 ## ALGORITHM :
-1.	Start the program.
-2.	2.	Import the `Scanner` class from the `java.util` package
-3.	Define a class named `ArrayExample`
-4.	Inside the `main` method:
--	a) Create a `Scanner` object called `scanner` to take user input
--	b) Declare an integer array `values` of size 5
--	c) Use a `for` loop to iterate from `i = 0` to `i < 5`:
--   d) Take input from the user and store it in `values[i]`
-5.	Print "Elements in Array are :"
-6.	Use another `for` loop to iterate from `i = 0` to `i < 5`:
--	a) Print each element in `values` followed by a space
-7.	Close the `scanner` to release resources
-8.	End
 
+1. Start the program.
+2. Import the necessary package `java.util`.
+3. Create a class `Person` with private variables: name, age, and country.
+4. Provide public getter and setter methods for accessing and modifying the private variables.
+5. In the main method, read the user inputs for name, age, and country.
+6. Create a `Person` object and assign values using setter methods.
+7. Display the details using getter methods.
+8. End the program.
 
-
-
+---
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Single Array using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+<h2 align="center"> 
+  🔐 <b>Program to Implement Access Specifiers Using Java</b> 
+</h2> 
+
+<p align="center"> 
+  👨‍💻 <b>Developed By:</b><br> 
+  <b>SRIDHAR C</b> 
+  <br><br> 
+  🆔 <b>Register Number:</b><br> 
+  <b>212225040425</b> 
+</p> 
+
+<hr> 
+
+<p align="center"> 
+  📌 <b>Language:</b> Java<br> 
+  📚 <b>Topic:</b> Access Specifiers 
+</p>
+
+
+---
+
+## SOURCE CODE:
+
+```java
+import java.util.*;
+public class Person {
+  
+    private String name;
+    private int age;
+    private String country;
+
+    public String getName() {
+        return name;
+    }
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getAge() {
+        return age;
+    }
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getCountry() {
+        return country;
+    }
+    public void setCountry(String country) {
+        this.country = country;
+    }
+    
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        String name = sc.nextLine();
+        int age = sc.nextInt();
+        sc.nextLine();
+        String country = sc.nextLine();
+        
+        Person obj = new Person();
+        obj.setName(name);
+        obj.setAge(age);
+        obj.setCountry(country);
+        
+        System.out.printf("Person 1 \nName: %s\nAge: %d\nCountry: %s", 
+                           obj.getName(), obj.getAge(), obj.getCountry());
+    }
+}
 ```
 
-## Sourcecode.java:
-
-
-
-
-
-
+---
 
 ## OUTPUT:
+<img width="907" height="526" alt="image" src="https://github.com/user-attachments/assets/09d0f4f7-5f66-4beb-9cd8-5f7d9b08d236" />
 
 
+---
 
 ## RESULT:
-Thus, the Java program Thus the java program to read 5 values and display the all 5 values from array using single dimensional  was executed successfully.
+Code run successfully.
 
-
+Thus, the Java program demonstrating access specifiers using getter and setter methods was successfully executed and verified.
