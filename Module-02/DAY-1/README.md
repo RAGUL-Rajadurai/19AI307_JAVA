@@ -1,43 +1,100 @@
-# Ex.No:2(A)  STATIC METHOD
+# Ex.No:2(A) CLASS AND OBJECT
+
+## QUESTION:
+
+Create a class **Course** with attributes **code**, **title**, and **credits**.
+Read details for two courses and display them in the following format:
+
+Example:
+
+| Input                          | Result                                                 |
+| ------------------------------ | ------------------------------------------------------ |
+| CS101 Java 4<br>CS102 Python 3 | CS101 | Java | 4 credits<br>CS102 | Python | 3 credits |
+
+---
 
 ## AIM:
-To create a java program for calculate cube of a number using static method.
+
+To write a Java program that creates a class with attributes and demonstrates object creation, attribute assignment, and displaying object data.
+
+---
 
 ## ALGORITHM :
-1.  Start : Begin the process of calculating the cube of a number.
-2.	Declare a variable to store input : Declare an integer variable n to hold the number whose cube will be calculated.
-3.	Create a Scanner object : Create a Scanner object (sc) to read the input from the user.
-4.	Read input from the user : Prompt the user to input an integer value. The input value is stored in the variable n.
-5.	Call the cubecal function : Call the function cubecal(n) which computes the cube of the number by performing n * n * n.
-6.	Store the result : Store the result of the cubecal function in an integer variable result.
-7.	Output the result :
-8.	Print the cube of the number using System.out.println("Cube is: " + result);.
-9.	End the program.
 
+1. Start the program.
+2. Import the necessary package `java.util`.
+3. Create a `Course` class with attributes: code, title, credits.
+4. In the main method, create two Course objects.
+5. Read input values for both objects.
+6. Display the course details in the required format.
+7. End the program.
 
-
+---
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Static method using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+<h2 align="center"> 
+  🏛️ <b>Program to Implement Class and Objects Using Java</b> 
+</h2> 
+
+<p align="center"> 
+  👨‍💻 <b>Developed By:</b><br> 
+  <b>SRIDHAR C</b> 
+  <br><br> 
+  🆔 <b>Register Number:</b><br> 
+  <b>212225040425</b> 
+</p> 
+
+<hr> 
+
+<p align="center"> 
+  📌 <b>Language:</b> Java<br> 
+  📚 <b>Topic:</b> Class and Objects 
+</p>
+
+---
+
+## SOURCE CODE:
+
+```java
+import java.util.Scanner;
+
+class Course {
+    String code;
+    String title;
+    int credits;
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        Course c1 = new Course();
+        c1.code = sc.next();
+        c1.title = sc.next();
+        c1.credits = sc.nextInt();
+
+        Course c2 = new Course();
+        c2.code = sc.next();
+        c2.title = sc.next();
+        c2.credits = sc.nextInt();
+
+        System.out.println(c1.code + " | " + c1.title + " | " + c1.credits + " credits");
+        System.out.println(c2.code + " | " + c2.title + " | " + c2.credits + " credits");
+
+        sc.close();
+    }
+}
 ```
 
-## Sourcecode.java:
-
-
-
-
-
-
+---
 
 ## OUTPUT:
+<img width="917" height="341" alt="image" src="https://github.com/user-attachments/assets/b11a2328-1f25-4c2e-b2bc-71ce3dbb9cee" />
 
 
+---
 
 ## RESULT:
-Thus the java program for calculate cube of a number using static method has been executed successfully.
 
+Thus, the Java program to implement classes and objects using the Course example was successfully executed and verified.
