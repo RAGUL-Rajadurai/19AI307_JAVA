@@ -1,47 +1,72 @@
-# Ex.No:5(A)  DATA HIDING AND ENCAPSULATION
+# Ex.No:5(A) INPUTSTREAMREADER
+
+## QUESTION:
+
+Write a program to read user input from the keyboard using **InputStreamReader**.
+
+### Example
+
+| **Input** | **Result**    |
+| --------- | ------------- |
+| Manoj     | Hello, Manoj! |
+
 ## AIM:
-To Create a java program to display name and location of the employee and use the encapsulation concepts
+
+To write a Java program that reads a string input from the keyboard using `InputStreamReader` and displays a greeting message.
 
 ## ALGORITHM :
-1.  Start the program
-2.	Define class `Employee`:
--	a) Declare two private `String` variables: `name1` and `name2`
--	b) Define `setname(String n1)` method to set `name1` to `n1`
--	c) Define `setname2(String n2)` method to set `name2` to `n2`
--	d) Define `get1()` method to return `name1`
--	e) Define `get2()` method to return `name2`
-3.	Define `Main` class with `main` method:
--	a) Create `Scanner` object `sc` for input
--	b) Read `name1` and `name2` from user input
--	c) Create ` Employee ` object `hl`
--	d) Use `hl.setname(name1)` and `hl.setname2(name2)` to set the names
--	e) Print the values of `hl.get1()` and `hl.get2()`
-4.	End
 
-
-
-
+1. Start the program.
+2. Import the necessary packages `java.util` and `java.io`.
+3. Create an `InputStreamReader` object to read user input.
+4. Wrap it in a `BufferedReader` to read a line of text.
+5. Read the user's name and print a greeting.
+6. End the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Data Hiding & Encapsulation using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+<h2 align="center">  
+  📥 <b>Program to Implement InputStreamReader Using Java</b>  
+</h2>  
+
+<p align="center">  
+  👨‍💻 <b>Developed By:</b><br>  
+  <b>SRIDHAR C</b>  
+  <br><br>  
+  🆔 <b>Register Number:</b><br>  
+  <b>212225040425</b>  
+</p>  
+
+<hr>  
+
+<p align="center">  
+  📌 <b>Language:</b> Java<br>  
+  📚 <b>Topic:</b> InputStreamReader  
+</p>
+
+
+## SOURCE CODE:
+
+```java
+import java.util.*;
+import java.io.*;
+
+class prog {
+    public static void main(String args[]) throws IOException {
+        Scanner sc = new Scanner(System.in);
+        InputStreamReader isr = new InputStreamReader(System.in);
+        BufferedReader br = new BufferedReader(isr);
+        String name = br.readLine();
+        System.out.println("Hello, " + name + "!");
+    }
+}
 ```
-
-## Sourcecode.java:
-
-
-
-
-
-
 
 ## OUTPUT:
 
+<img width="581" height="323" alt="image" src="https://github.com/user-attachments/assets/53a498a7-bb85-4619-8f5e-25b66a3b64b1" />
 
 
 ## RESULT:
-Thus , the  java program to display name and location of the employee and use the encapsulation concepts executed successfully.
+
+Thus, the Java program using `InputStreamReader` to read user input was successfully executed.
