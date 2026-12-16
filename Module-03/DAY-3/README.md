@@ -1,47 +1,93 @@
-# Ex.No:3(C)    STRING BUILDER IN JAVA
+# Ex.No:3(C) ABSTRACTION
+
+## QUESTION:
+
+Create an abstract class **TaxPayer** with an abstract method `calculateTax()`.
+Create two subclasses **SalariedPerson** and **BusinessPerson**, each implementing their respective tax calculation logic.
 
 ## AIM:
-To Create a java program use replace() method replaces the given String from the specified beginIndex and endIndex and use stringbuilder
+
+To write a Java program that demonstrates **abstraction** using an abstract class and method, implemented differently in subclasses for tax calculation.
 
 ## ALGORITHM :
-1.  Start the Program
-2.	Import `Scanner` and define class `replace`
-3.	In `main`:
--	a) Create `Scanner` object `sc`
--	b) Read a string `str` from user input
-4.	Create a `StringBuilder` object `sb` initialized with `str`
-5.	Use the `replace()` method to replace characters from index 1 to 3 with "Java"
-6.	Print the modified string using `sb.toString()`
-7.	End
 
-
-
-
-
+1. Start the program.
+2. Import the necessary package `java.util`.
+3. Create an abstract class `TaxPayer` with an abstract method `calculateTax()`.
+4. Create subclasses `SalariedPerson` and `BusinessPerson` that override `calculateTax()` with specific tax rules.
+5. Read taxpayer type and income from the user.
+6. Use conditional logic to create the appropriate subclass object.
+7. Call `calculateTax()` and print the tax.
+8. Stop the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a String Builder using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+<h2 align="center">  
+  🎭 <b>Program to Implement Abstraction Using Java</b>  
+</h2>  
+
+<p align="center">  
+  👨‍💻 <b>Developed By:</b><br>  
+  <b>SRIDHAR C</b>  
+  <br><br>  
+  🆔 <b>Register Number:</b><br>  
+  <b>212225040425</b>  
+</p>  
+
+<hr>  
+
+<p align="center">  
+  📌 <b>Language:</b> Java<br>  
+  📚 <b>Topic:</b> Abstraction  
+</p>
+
+## SOURCE CODE:
+
+```java
+import java.util.*;
+
+abstract class TaxPayer {
+    double income;
+    TaxPayer(double income) {
+        this.income = income;
+    }
+    abstract double calculateTax();
+}
+
+class SalariedPerson extends TaxPayer {
+    SalariedPerson(double income) {
+        super(income);
+    }
+    double calculateTax() {
+        return income * 0.10;
+    }
+}
+
+class BusinessPerson extends TaxPayer {
+    BusinessPerson(double income) {
+        super(income);
+    }
+    double calculateTax() {
+        return income * 0.15;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int type = sc.nextInt();
+        double income = sc.nextDouble();
+        TaxPayer p = (type == 1) ? new SalariedPerson(income) : new BusinessPerson(income);
+        System.out.printf("%.2f\n", p.calculateTax());
+    }
+}
 ```
 
-## Sourcecode.java:
-
-
-
-
-
-
-
 ## OUTPUT:
+<img width="617" height="472" alt="image" src="https://github.com/user-attachments/assets/18fd736a-a317-40b8-96b4-6f5515536824" />
 
 
 
 ## RESULT:
-Thus the java program use replace() method replaces the given String from the specified beginIndex and endIndex and use stringbuilder was executed successfully.
 
-
-
+Thus, the Java program implementing **abstraction** using an abstract class TaxPayer and its subclasses was successfully executed.
