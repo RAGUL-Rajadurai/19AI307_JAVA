@@ -1,41 +1,81 @@
-# Ex.No:4(A)  JAVA CONSTRUCTOR
+# Ex.No:4(A) EXCEPTION HANDLING
+
+## QUESTION:
+
+You are writing a Java program where you read a string input. If the input is "init", you create an object and call its method. If it's "null", no object is created. Your program crashes with a NullPointerException when "null" is entered.
+
 ## AIM:
-To create a Java program using constructor to print the circumference of rectangle.[l=5,w=6]
+
+To write a Java program that demonstrates exception handling by catching a NullPointerException when an object is not initialized.
 
 ## ALGORITHM :
-1.  1.	Start the Program.
-2.	Define a class `circum`
-3.	Inside the class, define two integer variables `l` and `w` with values 5 and 6, respectively
-4.	Create a constructor `circum()`:
--	a) Calculate the `circumference` as `2 * (l + w)`
--	b) Print the `circumference` twice with different labels ("Area of First Rectangle" and "Area of Second Rectangle")
-5.	In `main`, create an object `sc` of the `circum` class
-6.	End
 
-
-
-
+1. Start the program.
+2. Import the necessary package 'java.util'.
+3. Read a string input from the user.
+4. Declare an object reference and assign it null.
+5. Create an object only if the user enters "init".
+6. Attempt to call a method inside a try block.
+7. Catch NullPointerException and display an appropriate message.
+8. End the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Constructor using Java
-Developed by: 
-RegisterNumber:  
-*/
+
+<h2 align="center">  
+  ⚠️ <b>Program to Implement Exception Handling Using Java</b>  
+</h2>  
+
+<p align="center">  
+  👨‍💻 <b>Developed By:</b><br>  
+  <b>SRIDHAR C</b>  
+  <br><br>  
+  🆔 <b>Register Number:</b><br>  
+  <b>212225040425</b>  
+</p>  
+
+<hr>  
+
+<p align="center">  
+  📌 <b>Language:</b> Java<br>  
+  📚 <b>Topic:</b> Exception Handling  
+</p>
+
+
+## SOURCE CODE:
+
+```java
+import java.util.Scanner;
+
+class Example {
+    void display() {
+        System.out.println("Object exists");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        
+        Example ex = null;
+
+        if(str.equalsIgnoreCase("init")) {
+            ex = new Example();
+        } 
+        
+        try {
+            ex.display();
+        } catch (NullPointerException e) {
+            System.out.println("Object is null");
+        }
+    }
+}
 ```
 
-## Sourcecode.java:
-
-
-
-
-
-
-
 ## OUTPUT:
-
+<img width="697" height="248" alt="image" src="https://github.com/user-attachments/assets/c7218592-2d22-4201-86b7-52eb1352a65a" />
 
 
 ## RESULT:
-Thus the Java program using constructor to print the circumference of rectangle was executed successfully.
+
+Thus, the Java program to demonstrate exception handling using NullPointerException was successfully implemented.
